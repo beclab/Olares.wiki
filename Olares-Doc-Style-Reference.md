@@ -1,95 +1,85 @@
-Olares documentation is hosted using VitePress and supports standard Markdown syntax. For a complete guide, refer to the [VitePress Markdown extensions](https://vitepress.dev/guide/markdown).
+Olares documentation is maintained in both **English** and **Simplified Chinese**. To ensure a consistent and professional documentation experience, follow the guidelines outlined in this document. These guidelines are inspired by well-known industry style guides such as Microsoft, Google, and IBM.
 
-This page covers customized styles available for documentation.
+## General principles
+1. **Clarity**: Write in a way that is easy to understand for your target audience.
+2. **Consistency**: Follow the same rules and conventions throughout the documentation.
+3. **Conciseness**: Avoid unnecessary words or redundant phrasing.
+4. **Accessibility**: Use inclusive language and avoid jargon unless it is widely understood by the audience.
 
-## Images
-Images are an essential part of documentation. Follow these styling guidelines for consistency.
+## Voice and tone
+- **Voice**: Use an active voice wherever possible to make the documentation direct and actionable.
+    - Example: Instead of "The file can be downloaded", use "You can download the file".
+- **Tone**: Maintain a professional yet friendly tone across all documentation.
+    - Avoid overly casual expressions.
+    - Use a neutral, respectful tone.
 
-- Use the `#bordered` modifier to add a rounded border and shadow effect to your images.
+## Terminology
+- Use consistent terminology throughout the documentation.
+- Avoid ambiguous terms or idiomatic expressions that may not translate well.
+- Define technical terms or acronyms on their first use.
+    - Example: "Use the Application Programming Interface (API) to communicate between systems."
 
-    ```markdown
-    ![Olares Architecture Diagram](/images/manual/architecture-diagram.png#bordered)
-    ```
-- Use modifier to control the width of an image.
+## Capitalization
+- **Sentence-case capitalization**: Capitalize only the first word and proper nouns in headings, titles, and labels.
+    - Example: "Create a new file" (not "Create a New File").
+- Avoid unnecessary capitalization of words unless they are proper nouns, product names, or brand names.
 
-    ```markdown
-    ![Olares Architecture Diagram](/images/manual/architecture-diagram.png#bordered){width="50%"}
-    ```
+## Point of view
+- Use second person point of view to address the user/reader directly.
+    - Example: "You can configure the settings in the dashboard."
+- Use first person sparingly and only in contexts where it is necessary for clarity or tone.
+    - Example: "We recommend using the latest version for better performance."
 
-## Inline icons
-Leverage Material Design icons to enrich your documentation. The Material Symbols library is already imported. 
+## Punctuation
 
-1. Visit [Material Symbols and Icons](https://fonts.google.com/icons) library and locate the name of the icon. For example, `search`.
+### Dash
+- Avoid using em dashes (`—`) or en dashes (`–`). Use commas, parentheses, or rephrased sentences instead.
 
-  <img width="800" alt="locate-icon-name" src="https://github.com/user-attachments/assets/1ee37d6b-cdca-4dee-b087-c57f909f64e5" />
+### Quotation marks
+- Use straight quotation marks (`'` or `"`) for English text. Avoid curly quotation marks.
+- Place punctuation outside closing quotation marks in English unless it is part of the quoted material.
+- For nested quotes, use single quotation marks inside double quotation marks.
 
-  > [!TIP]
-  > Frequently used icon names:
-  > - `search`
-  > - `add`
-  > - `more_horiz`
+### Semicolon
+- Do not use semicolons in either English or Chinese. Use a period or conjunction to separate clauses instead.
 
-2. Use the `<i>` tag with the class `material-symbols-outlined` to embed the icon. For example:
-   ```markdown
-   Next to **Set custom Route ID**, click <i class="material-symbols-outlined">add</i>.
-   ```
+## Formatting and Style
+- **Lists**:
+    - Use bulleted lists for unordered items.
+    - Use numbered lists for sequential steps or prioritized items.
+- **Code**:
+    - Use inline code formatting for code snippets, commands, or file names.
+        - Example: `git commit -m "Message"`
+    - Use code blocks for longer examples.
+- **UI elements**:
+    - Use bold to refer to UI elements like buttons, menu options, and field names.
+        - Example: Click **Submit** to complete the process.
 
-3. Verify that the icon renders correctly during your local preview.
+### Referring to UI controls
+- Avoid directly referring to UI controls like "button", "menu", or similar terms unless absolutely necessary. This ensures a smoother and more natural reading experience.
+  - Example: Instead of "Click the **Save** button to apply changes", use "Click Save to apply changes".
 
-## Tabs
-Use tabs to organize platform-specific or contextual instructions.
+## Inclusive language
+- Avoid gendered pronouns. Use plural or neutral constructions instead.
+    - Example: Use "they/them" instead of "he/she".
+- Use inclusive terms:
+    - Instead of "master/slave", use "primary/secondary" or "leader/follower".
+    - Instead of "whitelist/blacklist", use "allowlist/blocklist".
 
-### Basic template
-```markdown
-<tabs>
-<template #tab1>
-content for tab1
-</template>
-<template #tab2>
-content for tab2
-</template>
-</tabs>
-```
-In this example, `tab1` and `tab2` will be displayed as the tab labels.
+## Chinese-specific guidelines
 
-### Multi-word labels
-Use dashes (`-`) in tab labels to represent spaces for multi-word labels:
+### Point of View
+- Use "你" instead of "您" to address users. The term "您" can feel too formal and create a sense of distance.
 
-```markdown
-<tabs>
-<template #this-is-tab1>
-content for tab1
-</template>
-<template #this-is-tab2>
-content for tab2
-</template>
-</tabs>
-```
+### Mixed Chinese and English text
+- When mixing Chinese and English text, ensure there is a space before and after the English text for better readability.
+    - Example: "请点击 Save 继续。"
 
-Below is an example of a tabbed structure for autofill setup across platforms:
+### Simplified Chinese standards
+- Follow Simplified Chinese conventions for punctuation, spacing, and grammar.
+- Use Chinese full-width punctuation*for Chinese text:
+    - Example: Use `。` instead of `.` for periods in Chinese.
 
-```Markdown
-<tabs>
-<template #Android>
-1. Open **LarePass**, and go to **Settings** > **Autofill**.
-2. Enable Autofill and select **LarePass** as your provider.
-3. Accept the security notice when prompted.
-</template>
-
-<template #iOS>
-Due to iOS system restrictions, you must manually enable autofill for LarePass:
-
-1. Open the **Settings** app.
-2. Search for Autofill settings.
-3. Enable Autofill and select **LarePass** as your autofill provider.
-</template>
-
-<template #Chrome-extension>
-Autofill is automatically enabled upon logging in with the browser extension.
-</template>
-</tabs>
-```
-
-Rendered result:
-
-<img width="600" alt="tabs-example" src="https://github.com/user-attachments/assets/d6e7bcd9-546d-463c-a2b6-a2e807748f0c" />
+### Avoid ambiguity
+- Avoid translating technical terms into Chinese if the English term is widely accepted (e.g., API, HTTP).
+    - Example: Use "API" instead of "应用程序接口".
